@@ -1,0 +1,897 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FoodRush — Delivered Fresh, Delivered Fast</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="stylesfood.css" />
+  </head>
+  <body>
+    <!-- ═══════════════════════════════════════════
+       STICKY NAVIGATION
+  ═══════════════════════════════════════════ -->
+    <header class="navbar">
+      <div class="nav-inner">
+        <!-- Logo -->
+        <a href="#home" class="nav-logo">
+          <span class="logo-emblem">🔥</span>
+          <span class="logo-wordmark">FoodRush</span>
+        </a>
+
+        <!-- Location Picker -->
+        <div class="nav-location">
+          <svg
+            class="pin-icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+            <circle cx="12" cy="10" r="3" />
+          </svg>
+          <div class="location-text">
+            <span class="city">Bengaluru</span>
+            <span class="area">Koramangala, 5th Block ▾</span>
+          </div>
+        </div>
+
+        <!-- Search -->
+        <div class="nav-searchbox">
+          <svg
+            class="search-ico"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+          >
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+          <input
+            class="search-inp"
+            type="text"
+            placeholder="Search restaurants, cuisines or dishes…"
+          />
+        </div>
+
+        <!-- Nav Actions -->
+        <nav class="nav-actions">
+          <a href="#offers" class="nav-act">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M20.59 13.41l-7.17 7.17a2 2 0 01-2.83 0L2 12V2h10l8.59 8.59a2 2 0 010 2.82z"
+              />
+              <line x1="7" y1="7" x2="7.01" y2="7" />
+            </svg>
+            Offers
+          </a>
+          <a href="#help" class="nav-act">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="12" r="10" />
+              <path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3" />
+              <line x1="12" y1="17" x2="12.01" y2="17" />
+            </svg>
+            Help
+          </a>
+          <a href="#signin" class="nav-act btn-signin">Sign In</a>
+          <a href="#cart" class="nav-act btn-cart">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="9" cy="21" r="1" />
+              <circle cx="20" cy="21" r="1" />
+              <path
+                d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"
+              />
+            </svg>
+            <span class="cart-badge">3</span>
+            Cart
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ═══════════════════════════════════════════
+       HERO SECTION
+  ═══════════════════════════════════════════ -->
+    <section id="home" class="hero">
+      <div class="hero-left">
+        <p class="hero-pill">🏅 India's #1 Food Delivery Platform</p>
+        <h1 class="hero-headline">
+          Hungry? <br />
+          <em class="headline-em">We deliver</em> <br />
+          happiness.
+        </h1>
+        <p class="hero-body">
+          From your favourite local joints to premium restaurants — fresh food
+          at your doorstep in 30 minutes or less.
+        </p>
+
+        <div class="hero-searchbar">
+          <div class="hbar-loc">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            <input type="text" placeholder="Enter your delivery address" />
+          </div>
+          <a href="#restaurants" class="hbar-btn"
+            >Find Food <span class="arrow">→</span></a
+          >
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat">
+            <strong>50,000+</strong>
+            <span>Restaurants</span>
+          </div>
+          <div class="stat-rule"></div>
+          <div class="stat">
+            <strong>~28 min</strong>
+            <span>Avg Delivery</span>
+          </div>
+          <div class="stat-rule"></div>
+          <div class="stat">
+            <strong>4.8 ★</strong>
+            <span>App Rating</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-blob"></div>
+        <div class="hero-plate">
+          <img
+            src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=560&h=560&fit=crop&crop=center"
+            alt="Delicious food spread"
+          />
+        </div>
+        <!-- Floating cards -->
+        <div class="float-card fc-burger">
+          <img
+            src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=56&h=56&fit=crop"
+            alt="Burger"
+          />
+          <div class="fc-text">
+            <strong>Smash Burger</strong>
+            <span>₹199 · 22 min</span>
+          </div>
+          <span class="fc-star">★ 4.8</span>
+        </div>
+        <div class="float-card fc-pizza">
+          <img
+            src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=56&h=56&fit=crop"
+            alt="Pizza"
+          />
+          <div class="fc-text">
+            <strong>Margherita</strong>
+            <span>₹349 · 28 min</span>
+          </div>
+          <span class="fc-star">★ 4.6</span>
+        </div>
+        <div class="float-card fc-badge">
+          <div class="fc-badge-inner">
+            <span class="badge-num">30</span>
+            <span class="badge-unit">min</span>
+          </div>
+          <span class="fc-badge-label">Avg Delivery</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+       PROMO OFFERS STRIP
+  ═══════════════════════════════════════════ -->
+    <section id="offers" class="promo-section">
+      <div class="container">
+        <div class="sec-header">
+          <div>
+            <p class="sec-eyebrow">Hot Deals</p>
+            <h2 class="sec-title">Exclusive Offers For You</h2>
+          </div>
+          <a href="#offers" class="sec-cta">See All Deals →</a>
+        </div>
+
+        <div class="promo-rail">
+          <div class="promo-card pc-flame">
+            <div class="pc-body">
+              <span class="pc-tag">🔥 Flash Deal</span>
+              <h3>50% OFF</h3>
+              <p>Up to ₹100 on your first order</p>
+              <a href="#restaurants" class="pc-btn">Grab Now</a>
+            </div>
+            <div class="pc-img">
+              <img
+                src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=140&h=140&fit=crop"
+                alt="Burger deal"
+              />
+            </div>
+          </div>
+
+          <div class="promo-card pc-violet">
+            <div class="pc-body">
+              <span class="pc-tag">🚚 Weekend Offer</span>
+              <h3>₹0 Delivery</h3>
+              <p>Free delivery on orders above ₹199</p>
+              <a href="#restaurants" class="pc-btn">Order Now</a>
+            </div>
+            <div class="pc-img">
+              <img
+                src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=140&h=140&fit=crop"
+                alt="Pizza deal"
+              />
+            </div>
+          </div>
+
+          <div class="promo-card pc-teal">
+            <div class="pc-body">
+              <span class="pc-tag">💳 Bank Offer</span>
+              <h3>20% Back</h3>
+              <p>Cashback with HDFC &amp; ICICI cards</p>
+              <a href="#restaurants" class="pc-btn">Apply Deal</a>
+            </div>
+            <div class="pc-img">
+              <img
+                src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=140&h=140&fit=crop"
+                alt="Biryani deal"
+              />
+            </div>
+          </div>
+
+          <div class="promo-card pc-rose">
+            <div class="pc-body">
+              <span class="pc-tag">⭐ Loyalty</span>
+              <h3>2× Coins</h3>
+              <p>Double FoodCoins on every order today</p>
+              <a href="#restaurants" class="pc-btn">Earn More</a>
+            </div>
+            <div class="pc-img">
+              <img
+                src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=140&h=140&fit=crop"
+                alt="Sushi deal"
+              />
+            </div>
+          </div>
+
+          <div class="promo-card pc-amber">
+            <div class="pc-body">
+              <span class="pc-tag">🎯 New User</span>
+              <h3>Flat ₹150</h3>
+              <p>Off on your very first FoodRush order</p>
+              <a href="#restaurants" class="pc-btn">Claim Offer</a>
+            </div>
+            <div class="pc-img">
+              <img
+                src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=140&h=140&fit=crop"
+                alt="Curry deal"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+       FOOD CATEGORIES
+  ═══════════════════════════════════════════ -->
+    <section id="categories" class="categories-section">
+      <div class="container">
+        <div class="sec-header">
+          <div>
+            <p class="sec-eyebrow">Browse</p>
+            <h2 class="sec-title">What's On Your Mind?</h2>
+          </div>
+        </div>
+
+        <div class="cat-rail">
+          <a href="#restaurants" class="cat-item">
+            <div class="cat-ring">
+              <img
+                src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=120&h=120&fit=crop&crop=center"
+                alt="Biryani"
+              />
+            </div>
+            <span>Biryani</span>
+          </a>
+
+          <a href="#restaurants" class="cat-item">
+            <div class="cat-ring">
+              <img
+                src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=120&h=120&fit=crop&crop=center"
+                alt="Pizza"
+              />
+            </div>
+            <span>Pizza</span>
+          </a>
+
+          <a href="#restaurants" class="cat-item">
+            <div class="cat-ring">
+              <img
+                src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=120&h=120&fit=crop&crop=center"
+                alt="Burger"
+              />
+            </div>
+            <span>Burger</span>
+          </a>
+
+          <a href="#restaurants" class="cat-item">
+            <div class="cat-ring">
+              <img
+                src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=120&h=120&fit=crop&crop=center"
+                alt="Sushi"
+              />
+            </div>
+            <span>Sushi</span>
+          </a>
+
+          <a href="#restaurants" class="cat-item">
+            <div class="cat-ring">
+              <img
+                src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=120&h=120&fit=crop&crop=center"
+                alt="Pasta"
+              />
+            </div>
+            <span>Pasta</span>
+          </a>
+
+          <a href="#restaurants" class="cat-item">
+            <div class="cat-ring">
+              <img
+                src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=120&h=120&fit=crop&crop=center"
+                alt="Desserts"
+              />
+            </div>
+            <span>Desserts</span>
+          </a>
+
+          <a href="#restaurants" class="cat-item">
+            <div class="cat-ring">
+              <img
+                src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?w=120&h=120&fit=crop&crop=center"
+                alt="South Indian"
+              />
+            </div>
+            <span>South Indian</span>
+          </a>
+
+          <a href="#restaurants" class="cat-item">
+            <div class="cat-ring">
+              <img
+                src="https://images.unsplash.com/photo-1585032226651-759b368d7246?w=120&h=120&fit=crop&crop=center"
+                alt="Chinese"
+              />
+            </div>
+            <span>Chinese</span>
+          </a>
+
+          <a href="#restaurants" class="cat-item">
+            <div class="cat-ring">
+              <img
+                src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?w=120&h=120&fit=crop&crop=center"
+                alt="Rolls"
+              />
+            </div>
+            <span>Rolls</span>
+          </a>
+
+          <a href="#restaurants" class="cat-item">
+            <div class="cat-ring">
+              <img
+                src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=120&h=120&fit=crop&crop=center"
+                alt="Healthy"
+              />
+            </div>
+            <span>Healthy</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+       RESTAURANT CHAINS
+  ═══════════════════════════════════════════ -->
+    <section id="restaurants" class="restaurants-section">
+      <div class="container">
+        <div class="sec-header">
+          <div>
+            <p class="sec-eyebrow">Top Picks</p>
+            <h2 class="sec-title">Restaurant Chains Near You</h2>
+          </div>
+          <a href="#restaurants" class="sec-cta">See All →</a>
+        </div>
+
+        <div class="rest-grid">
+          <!-- Card 1 -->
+          <a href="#dishes" class="rest-card">
+            <div class="rest-thumb">
+              <img
+                src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=420&h=240&fit=crop"
+                alt="The Burger Lab"
+              />
+              <span class="rest-label label-green">40% OFF upto ₹80</span>
+              <span class="rest-eta">⏱ 22 min</span>
+            </div>
+            <div class="rest-body">
+              <div class="rest-row">
+                <h3>The Burger Lab</h3>
+                <span class="rest-rating">★ 4.5</span>
+              </div>
+              <p class="rest-tags">Burgers · Wraps · Shakes</p>
+              <p class="rest-meta">22–28 min &nbsp;·&nbsp; ₹200 for one</p>
+            </div>
+          </a>
+
+          <!-- Card 2 -->
+          <a href="#dishes" class="rest-card">
+            <div class="rest-thumb">
+              <img
+                src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=420&h=240&fit=crop"
+                alt="Spice Garden"
+              />
+              <span class="rest-label label-green">20% OFF</span>
+              <span class="rest-eta">⏱ 35 min</span>
+            </div>
+            <div class="rest-body">
+              <div class="rest-row">
+                <h3>Spice Garden</h3>
+                <span class="rest-rating">★ 4.3</span>
+              </div>
+              <p class="rest-tags">North Indian · Mughlai · Dal Makhani</p>
+              <p class="rest-meta">34–40 min &nbsp;·&nbsp; ₹350 for one</p>
+            </div>
+          </a>
+
+          <!-- Card 3 -->
+          <a href="#dishes" class="rest-card">
+            <div class="rest-thumb">
+              <img
+                src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=420&h=240&fit=crop"
+                alt="Pizza Republic"
+              />
+              <span class="rest-label label-green">30% OFF</span>
+              <span class="rest-eta">⏱ 30 min</span>
+            </div>
+            <div class="rest-body">
+              <div class="rest-row">
+                <h3>Pizza Republic</h3>
+                <span class="rest-rating">★ 4.4</span>
+              </div>
+              <p class="rest-tags">Pizza · Italian · Pasta · Garlic Bread</p>
+              <p class="rest-meta">28–34 min &nbsp;·&nbsp; ₹300 for one</p>
+            </div>
+          </a>
+
+          <!-- Card 4 -->
+          <a href="#dishes" class="rest-card">
+            <div class="rest-thumb">
+              <img
+                src="https://images.unsplash.com/photo-1559410545-0bdcd187e0a6?w=420&h=240&fit=crop"
+                alt="Sushi Sakura"
+              />
+              <span class="rest-label label-fire">✨ NEW</span>
+              <span class="rest-eta">⏱ 40 min</span>
+            </div>
+            <div class="rest-body">
+              <div class="rest-row">
+                <h3>Sushi Sakura</h3>
+                <span class="rest-rating rating-dark">★ 4.6</span>
+              </div>
+              <p class="rest-tags">Japanese · Sushi · Ramen · Edamame</p>
+              <p class="rest-meta">38–45 min &nbsp;·&nbsp; ₹800 for one</p>
+            </div>
+          </a>
+
+          <!-- Card 5 -->
+          <a href="#dishes" class="rest-card">
+            <div class="rest-thumb">
+              <img
+                src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=420&h=240&fit=crop"
+                alt="Noodle House"
+              />
+              <span class="rest-label label-green">15% OFF</span>
+              <span class="rest-eta">⏱ 30 min</span>
+            </div>
+            <div class="rest-body">
+              <div class="rest-row">
+                <h3>Noodle House</h3>
+                <span class="rest-rating">★ 4.2</span>
+              </div>
+              <p class="rest-tags">Chinese · Noodles · Dimsums · Soups</p>
+              <p class="rest-meta">28–34 min &nbsp;·&nbsp; ₹250 for one</p>
+            </div>
+          </a>
+
+          <!-- Card 6 -->
+          <a href="#dishes" class="rest-card">
+            <div class="rest-thumb">
+              <img
+                src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=420&h=240&fit=crop"
+                alt="Green Bowl"
+              />
+              <span class="rest-label label-fire">🔥 TRENDING</span>
+              <span class="rest-eta">⏱ 20 min</span>
+            </div>
+            <div class="rest-body">
+              <div class="rest-row">
+                <h3>Green Bowl</h3>
+                <span class="rest-rating rating-dark">★ 4.7</span>
+              </div>
+              <p class="rest-tags">Healthy · Salads · Smoothies · Wraps</p>
+              <p class="rest-meta">18–24 min &nbsp;·&nbsp; ₹400 for one</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+       POPULAR DISHES
+  ═══════════════════════════════════════════ -->
+    <section id="dishes" class="dishes-section">
+      <div class="container">
+        <div class="sec-header">
+          <div>
+            <p class="sec-eyebrow">Bestsellers</p>
+            <h2 class="sec-title">Dishes Everyone's Ordering</h2>
+          </div>
+          <a href="#dishes" class="sec-cta">Browse All →</a>
+        </div>
+
+        <div class="dish-grid">
+          <div class="dish-card">
+            <div class="dish-thumb">
+              <img
+                src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=320&h=210&fit=crop"
+                alt="Butter Chicken"
+              />
+              <span class="dish-dot veg" title="Vegetarian">▣</span>
+            </div>
+            <div class="dish-body">
+              <h4>Butter Chicken Masala</h4>
+              <p>Spice Garden</p>
+              <div class="dish-footer">
+                <span class="dish-price">₹285</span>
+                <a href="#cart" class="dish-add">+ Add</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="dish-card">
+            <div class="dish-thumb">
+              <img
+                src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=320&h=210&fit=crop"
+                alt="Margherita Pizza"
+              />
+              <span class="dish-dot veg" title="Vegetarian">▣</span>
+            </div>
+            <div class="dish-body">
+              <h4>Margherita Pizza</h4>
+              <p>Pizza Republic</p>
+              <div class="dish-footer">
+                <span class="dish-price">₹349</span>
+                <a href="#cart" class="dish-add">+ Add</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="dish-card">
+            <div class="dish-thumb">
+              <img
+                src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=320&h=210&fit=crop"
+                alt="Sushi Platter"
+              />
+              <span class="dish-dot nonveg" title="Non-Vegetarian">▣</span>
+            </div>
+            <div class="dish-body">
+              <h4>Salmon Sushi Platter (8 pcs)</h4>
+              <p>Sushi Sakura</p>
+              <div class="dish-footer">
+                <span class="dish-price">₹699</span>
+                <a href="#cart" class="dish-add">+ Add</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="dish-card">
+            <div class="dish-thumb">
+              <img
+                src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=320&h=210&fit=crop"
+                alt="Smash Burger"
+              />
+              <span class="dish-dot nonveg" title="Non-Vegetarian">▣</span>
+            </div>
+            <div class="dish-body">
+              <h4>Classic Smash Burger</h4>
+              <p>The Burger Lab</p>
+              <div class="dish-footer">
+                <span class="dish-price">₹199</span>
+                <a href="#cart" class="dish-add">+ Add</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="dish-card">
+            <div class="dish-thumb">
+              <img
+                src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=320&h=210&fit=crop"
+                alt="Pasta Arrabbiata"
+              />
+              <span class="dish-dot veg" title="Vegetarian">▣</span>
+            </div>
+            <div class="dish-body">
+              <h4>Pasta Arrabbiata</h4>
+              <p>Pizza Republic</p>
+              <div class="dish-footer">
+                <span class="dish-price">₹279</span>
+                <a href="#cart" class="dish-add">+ Add</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="dish-card">
+            <div class="dish-thumb">
+              <img
+                src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=320&h=210&fit=crop"
+                alt="Dessert"
+              />
+              <span class="dish-dot veg" title="Vegetarian">▣</span>
+            </div>
+            <div class="dish-body">
+              <h4>Mango Kulfi (3 Scoops)</h4>
+              <p>Green Bowl</p>
+              <div class="dish-footer">
+                <span class="dish-price">₹149</span>
+                <a href="#cart" class="dish-add">+ Add</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+       WHY FOODRUSH
+  ═══════════════════════════════════════════ -->
+    <section class="why-section">
+      <div class="container">
+        <p class="sec-eyebrow centered">Our Promise</p>
+        <h2 class="sec-title centered">Why Millions Choose FoodRush</h2>
+
+        <div class="why-grid">
+          <div class="why-card">
+            <div class="why-icon">⚡</div>
+            <h3>Lightning Delivery</h3>
+            <p>
+              Our hyper-local delivery fleet gets food to you in as little as 20
+              minutes, piping hot.
+            </p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">👨‍🍳</div>
+            <h3>Curated Restaurants</h3>
+            <p>
+              We partner only with restaurants that pass our rigorous quality
+              and hygiene audits.
+            </p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">💸</div>
+            <h3>Best Price Guarantee</h3>
+            <p>
+              Exclusive deals and daily offers ensure you always get the most
+              value for your money.
+            </p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">📍</div>
+            <h3>Live Order Tracking</h3>
+            <p>
+              Watch your order travel from the kitchen to your door with
+              real-time GPS tracking.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+       APP DOWNLOAD BANNER
+  ═══════════════════════════════════════════ -->
+    <section class="app-section">
+      <div class="container">
+        <div class="app-banner">
+          <div class="app-text">
+            <p class="sec-eyebrow">Mobile App</p>
+            <h2>Order Smarter. <br />Download the App.</h2>
+            <p>
+              Enjoy exclusive app-only deals, faster checkout, and real-time
+              tracking. Over 12 million downloads.
+            </p>
+            <div class="app-btns">
+              <a href="#" class="app-dl-btn">
+                <span>🍎</span>
+                <div>
+                  <small>Download on the</small>
+                  <strong>App Store</strong>
+                </div>
+              </a>
+              <a href="#" class="app-dl-btn">
+                <span>▶</span>
+                <div>
+                  <small>Get it on</small>
+                  <strong>Google Play</strong>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="app-visual">
+            <img
+              src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=380&h=380&fit=crop&crop=center"
+              alt="App preview food"
+            />
+            <div class="app-glow"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+       TESTIMONIALS STRIP
+  ═══════════════════════════════════════════ -->
+    <section class="reviews-section">
+      <div class="container">
+        <p class="sec-eyebrow centered">Testimonials</p>
+        <h2 class="sec-title centered">What Our Customers Say</h2>
+
+        <div class="reviews-rail">
+          <div class="review-card">
+            <p class="review-stars">★★★★★</p>
+            <p class="review-text">
+              "FoodRush is the only app I need. The food arrives faster than any
+              other service, always fresh and hot. Totally impressed!"
+            </p>
+            <div class="reviewer">
+              <div class="reviewer-avatar">A</div>
+              <div>
+                <strong>Ananya S.</strong>
+                <span>Koramangala, Bengaluru</span>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <p class="review-stars">★★★★★</p>
+            <p class="review-text">
+              "The variety is amazing and the deals are incredible. I save a lot
+              every month using the cashback offers. Best food app hands down."
+            </p>
+            <div class="reviewer">
+              <div class="reviewer-avatar">R</div>
+              <div>
+                <strong>Rahul M.</strong>
+                <span>Indiranagar, Bengaluru</span>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <p class="review-stars">★★★★☆</p>
+            <p class="review-text">
+              "Live tracking makes all the difference. I know exactly when my
+              food arrives. The restaurant selection is top-notch as well."
+            </p>
+            <div class="reviewer">
+              <div class="reviewer-avatar">P</div>
+              <div>
+                <strong>Priya K.</strong>
+                <span>HSR Layout, Bengaluru</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+    <footer id="help" class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo footer-logo-link">
+            <span class="logo-emblem">🔥</span>
+            <span class="logo-wordmark">FoodRush</span>
+          </a>
+          <p class="footer-desc">
+            Delivering happiness to your doorstep, one meal at a time. Serving
+            100+ cities across India.
+          </p>
+          <div class="socials">
+            <a href="#" class="soc-btn">Twitter</a>
+            <a href="#" class="soc-btn">Instagram</a>
+            <a href="#" class="soc-btn">LinkedIn</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h5>Company</h5>
+          <ul>
+            <li><a href="#home">About Us</a></li>
+            <li><a href="#restaurants">Restaurants</a></li>
+            <li><a href="#offers">Careers</a></li>
+            <li><a href="#help">Newsroom</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>For Partners</h5>
+          <ul>
+            <li><a href="#">Partner With Us</a></li>
+            <li><a href="#">Restaurant Portal</a></li>
+            <li><a href="#">Delivery Partner</a></li>
+            <li><a href="#">Advertise</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Support</h5>
+          <ul>
+            <li><a href="#help">Help Centre</a></li>
+            <li><a href="#help">Contact Us</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bar">
+        <p>
+          © 2025 FoodRush Technologies Pvt. Ltd. · All rights reserved · Made
+          with ❤️ in Bengaluru
+        </p>
+        <div class="footer-badges">
+          <span>🔒 Secure Payments</span>
+          <span>🌿 Carbon Neutral</span>
+          <span>🏆 ISO Certified</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Anchor targets for nav links -->
+    <div id="signin" style="display: none"></div>
+    <div id="cart" style="display: none"></div>
+  </body>
+</html>
